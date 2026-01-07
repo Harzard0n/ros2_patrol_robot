@@ -27,7 +27,7 @@ class PatrolNode(BasicNavigator):
         self.subscription_image = self.create_subscription(
             Image, '/camera_sensor/image_raw', self.image_callback, 10)
         
-        self.buffer_ = Buffer()
+        self._ = Buffer()
         self.listener_ = TransformListener(self.buffer_, self)
 
     def get_pose_by_xyyaw(self, x, y, yaw):
